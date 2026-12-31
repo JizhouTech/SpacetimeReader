@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1005,1419" overflow="scroll" scrollBarFlags="148" scrollBar="auto" scrollBarRes="ui://a8iznqcw9zfne,ui://a8iznqcw9zfn0">
+  <displayList>
+    <richtext id="n1_isvk" name="Chapter" xy="1,1" size="985,410" fontSize="45" leading="15" autoSize="height" text="    醉里挑灯看剑，梦回吹角连营。八百里分麾下炙，五十弦翻塞外声。沙场秋点兵。&#xA;&#xA;    马作的卢飞快，弓如霹雳弦惊。了却君王天下事，赢得生前身后名。可怜白发生！&#xA;">
+      <relation target="" sidePair="width-width,left-left"/>
+    </richtext>
+  </displayList>
+</component>

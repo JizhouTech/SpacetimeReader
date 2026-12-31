@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="300,65" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <displayList>
+    <loader id="n1_ek27" name="icon" xy="38,0" size="65,65" url="ui://a8iznqcwve032q" align="center" vAlign="middle">
+      <relation target="" sidePair="height-height,left-left"/>
+    </loader>
+  </displayList>
+  <Button/>
+</component>

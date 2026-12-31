@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1080,640">
+  <displayList>
+    <graph id="n62_dwkt" name="bg0" xy="0,240" size="1080,400" type="rect" lineSize="0">
+      <relation target="" sidePair="width-width,bottom-bottom"/>
+    </graph>
+    <graph id="n45_dwkt" name="bg1" xy="0,0" size="1080,640" type="rect" lineSize="0" corner="25">
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <text id="n70_w93g" name="TxtUsedTime" xy="374,27" size="334,54" fontSize="40" vars="true" underline="true" text=" 您已阅读{UsedTime=00:00:00} ">
+      <relation target="" sidePair="center-center,top-top"/>
+    </text>
+    <text id="n79_cbnx" name="n79" xy="48,134" size="98,54" fontSize="40" vAlign="middle" autoSize="shrink" singleLine="true" text="阅读"/>
+    <component id="n80_cbnx" name="BtnJump" src="ne5624" fileName="components/Btn_Ch40_Rect.xml" xy="174,127" size="169,67">
+      <Button title="章节跳转" titleFontSize="35"/>
+    </component>
+    <component id="n82_cbnx" name="BtnCatalog" src="ne5624" fileName="components/Btn_Ch40_Rect.xml" xy="365,127" size="171,67">
+      <Button title="目录" titleFontSize="35"/>
+    </component>
+    <component id="n83_mghi" name="BtnReset" src="ne5624" fileName="components/Btn_Ch40_Rect.xml" xy="581,127" size="168,67">
+      <Button title="复位" titleFontSize="35"/>
+    </component>
+    <component id="n84_mghi" name="CbxReadMode" src="ycp23c" fileName="components/CbxMode.xml" xy="798,120" size="204,80">
+      <ComboBox titleColor="#3300ff" visibleItemCount="5" direction="down">
+        <item title=" 平面模式"/>
+        <item title=" 立体模式"/>
+      </ComboBox>
+    </component>
+    <component id="n86_11nt9" name="ChbxShowTitle" src="ne5627" fileName="components/CheckBox_Ch40_Blank.xml" xy="43,373" size="256,86">
+      <Button title="显示书名"/>
+    </component>
+    <text id="n87_11nt9" name="n87" xy="50,255" size="108,59" fontSize="40" autoSize="shrink" text="行数"/>
+    <text id="n88_11nt9" name="n88" xy="609,255" size="108,59" fontSize="40" autoSize="shrink" text="宽度">
+      <relation target="n90_11nt9" sidePair="right-left"/>
+    </text>
+    <component id="n89_11nt9" name="CobxRowNum" src="ycp23c" fileName="components/CbxMode.xml" xy="213,244" size="115,80">
+      <ComboBox visibleItemCount="6" direction="down"/>
+    </component>
+    <component id="n90_11nt9" name="CobxColNum" src="ycp23c" fileName="components/CbxMode.xml" xy="769,244" size="115,80">
+      <relation target="" sidePair="right-center%"/>
+      <ComboBox visibleItemCount="6" direction="down"/>
+    </component>
+    <component id="n91_11nt9" name="ChbxAutoHideText" src="ne5627" fileName="components/CheckBox_Ch40_Blank.xml" xy="412,373" size="256,86">
+      <relation target="" sidePair="center-center"/>
+      <Button title="文字自隐"/>
+    </component>
+    <component id="n92_11nt9" name="ChbxTPAllShow" src="ne5627" fileName="components/CheckBox_Ch40_Blank.xml" xy="770,373" size="256,86" tooltips="翻页、复位后显示所有文字">
+      <relation target="" sidePair="right-right"/>
+      <Button title="翻页全显"/>
+    </component>
+    <component id="n93_11nt9" name="BtnResetPage" src="ne5624" fileName="components/Btn_Ch40_Rect.xml" xy="412,499" size="256,86">
+      <relation target="" sidePair="right-right"/>
+      <Button title="页面复位"/>
+    </component>
+    <component id="n94_11nt9" name="BtnResetConfig" src="ne5624" fileName="components/Btn_Ch40_Rect.xml" xy="45,501" size="256,86">
+      <relation target="" sidePair="center-center"/>
+      <Button title="默认设置"/>
+    </component>
+  </displayList>
+</component>

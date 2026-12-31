@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1080,150" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <displayList>
+    <graph id="n0_wk2g" name="n0" xy="0,0" size="1080,150" touchable="false" type="rect" lineSize="0">
+      <gearDisplay controller="button" pages="0,2"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <graph id="n2_wk2g" name="n2" xy="0,0" size="1080,150" touchable="false" type="rect" lineSize="0" fillColor="#ffcccccc">
+      <gearDisplay controller="button" pages="1,3"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <text id="n6_wk2g" name="Info" xy="512,0" size="466,150" fontSize="40" color="#222222" align="right" vAlign="middle" autoSize="none" autoClearText="true" text="">
+      <relation target="" sidePair="height-height,right-right"/>
+    </text>
+    <text id="n3_wk2g" name="title" xy="151,0" size="340,150" fontSize="45" vAlign="middle" autoSize="shrink" autoClearText="true" text="示例文本" singleLine="true">
+      <relation target="" sidePair="width-width,height-height,left-left,top-top"/>
+    </text>
+    <loader id="n4_wk2g" name="icon" xy="45,50" size="50,50" align="center" vAlign="middle" fill="scale" clearOnPublish="true">
+      <relation target="" sidePair="middle-middle,left-left"/>
+    </loader>
+    <image id="n5_wk2g" name="n5" src="p8031h" fileName="images/RArrow.png" xy="1001,50">
+      <relation target="" sidePair="middle-middle,right-right"/>
+    </image>
+  </displayList>
+  <Button/>
+</component>

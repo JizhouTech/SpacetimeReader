@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- MainUI/UserUI.xml -->
+  <string name="a8iznqcwtlja0-n29_e1wf" mz="TxtDelCharNum">Text Cleared: {DelCharNum=0}</string>
+  <!-- MainUI/components/BottomNavigationMenu.xml -->
+  <string name="a8iznqcwtlja3-n20_n541" mz="About">About</string>
+  <string name="a8iznqcwtlja3-n23_n541" mz="SpaceTime">Read</string>
+  <string name="a8iznqcwtlja3-n25_n541" mz="BookRoom">Library</string>
+  <!-- MainUI/SingleBook.xml -->
+  <string name="a8iznqcwsjo6d-n11_iqru" mz="Title">Po Zhen Zi · Heroic Verses Dedicated to Chen Tongfu</string>
+  <string name="a8iznqcwsjo6d-n27_g7hz" mz="BtnPreChapter">Previous</string>
+  <string name="a8iznqcwsjo6d-n28_g7hz" mz="BtnNextChapter">Next</string>
+  <string name="a8iznqcwsjo6d-n31_g7hz" mz="BtnJump">Read from Top Left</string>
+  <string name="a8iznqcwsjo6d-n32_g7hz" mz="BtnRctPos">Last Bookmark</string>
+  <string name="a8iznqcwsjo6d-n34_ek27" mz="BtnCatalog">Contents</string>
+  <!-- MainUI/components/TextView.xml -->
+  <string name="a8iznqcwl5kx2-n1_isvk" mz="Chapter">    Drunk, I lit the lamp to study my sword, then dreamed back to the camps where horns sounded across the lines. Roast meat was shared among the troops over eight hundred li; fifty strings played frontier melodies. On the battlefield, in autumn, the troops were paraded.
+
+    Horses galloped like Dilu; bows cracked like thunder. To serve the sovereign and settle the affairs of the realm, and win renown in life and after death. Alas, white hairs appear!
+</string>
+  <!-- MainUI/BookRoom.xml -->
+  <string name="a8iznqcwqp8t1e-n11_iqru" mz="Title">Library</string>
+  <string name="a8iznqcwqp8t1e-n30_wk2g" mz="n30">Sample Book</string>
+  <string name="a8iznqcwqp8t1e-n32_wk2g" mz="n32">Local Books</string>
+  <string name="a8iznqcwqp8t1e-n42_oxxx" mz="BtnImport">Import EPUB/TXT</string>
+  <!-- MainUI/About.xml -->
+  <string name="a8iznqcwqp8t1f-n11_iqru" mz="Title">About</string>
+  <string name="a8iznqcwqp8t1f-n26_qp8t-0" mz="List">Guide</string>
+  <string name="a8iznqcwqp8t1f-n26_qp8t-1" mz="List">Disclaimer</string>
+  <string name="a8iznqcwqp8t1f-n26_qp8t-2" mz="List">Privacy Policy</string>
+  <string name="a8iznqcwqp8t1f-n26_qp8t-3" mz="List">About SpacetimeReader</string>
+  <!-- MainUI/components/BtnConfigBar.xml -->
+  <string name="a8iznqcwwk2g1k-n3_wk2g" mz="title">Sample Text</string>
+  <!-- MainUI/components/Btn_Ch40_Switch.xml -->
+  <string name="a8iznqcwoxxx1y-n4_oxxx" mz="n4">Delete</string>
+  <string name="a8iznqcwoxxx1y-n5_oxxx" mz="n5">Read</string>
+  <string name="a8iznqcwoxxx1y-n6_oxxx" mz="n6">Tap</string>
+  <!-- MainUI/components/InfoDlg.xml -->
+  <string name="a8iznqcwoxxx22-n1_oxxx" mz="BtnPositive">OK</string>
+  <string name="a8iznqcwoxxx22-n2_oxxx" mz="BtnNegative">Cancel</string>
+  <string name="a8iznqcwoxxx22-n4_oxxx" mz="Title">Message</string>
+  <!-- MainUI/components/CheckBox_Ch40_Blank.xml -->
+  <string name="a8iznqcwne5627-n4_ne56" mz="title">Text</string>
+  <!-- MainUI/components/BtnConfigBarNoIcon.xml -->
+  <string name="a8iznqcwrdwm2m-n3_wk2g" mz="title">Sample Text</string>
+  <!-- MainUI/AboutApp.xml -->
+  <string name="a8iznqcwlxj92t-n11_iqru" mz="Title">SpacetimeReader</string>
+  <string name="a8iznqcwlxj92t-n30_ve03" mz="TxtVersion">Version 1.0.0</string>
+  <string name="a8iznqcwlxj92t-n32_ve03" mz="TxtUserItem">Copyright© 2025-2026, jizhou.tech. All rights reserved.</string>
+  <!-- MainUI/AgreementDlg.xml -->
+  <string name="a8iznqcwr4pj31-n11_iqru" mz="Title">Notice</string>
+  <!-- MainUI/components/BtnChangePassWord.xml -->
+  <string name="a8iznqcwu64333-n1_hk1u" mz="title">Change Password</string>
+  <!-- MainUI/Manual.xml -->
+  <string name="a8iznqcwevyg36-n11_iqru" mz="Title">Guide</string>
+  <!-- MainUI/components/TextViewManual.xml -->
+  <string name="a8iznqcwevyg37-n1_isvk" mz="Chapter">[color=#000000][size=50][b]·How to Read in 3D:[/b] Hold the screen at a comfortable distance, choose a lamp or window behind you as a reference, and treat the screen as a mirror to observe that reference. Your focal point then falls behind the screen; keep this state while watching the text on the screen, and you will see the text moving in 3D space. Once you are skilled, you can shift your focus behind the screen without a reference.[/size][/color] &lt;img src='ui://a8iznqcwd1zh5j'/&gt;
+[color=#000000][size=50][color=#000000][size=50][b]1 Reading Page[/b][/size][/color] 
+[b]1.1 Pause:[/b] Press and hold with one finger outside the page to pause text movement.
+[b]1.2 Text Orientation:[/b] Long-press inside the page to fix the text movement direction in 3D mode.
+[b]1.3 Quick Menu:[/b] Swipe up along either side of the screen or tap the page to open it.
+
+[color=#000000][size=50][b]2 Quick Menu[/b][/size][/color] 
+[b]2.1 General - Hide Chars:[/b] Chars automatically hide after reaching the far plane.
+[b]2.2 General - Flip Show:[/b] Show all chars after flip.
+[b]2.3 Text - Move - Custom:[/b] Set the movement speed, distance and time interval of the text.</string>
+  <!-- MainUI/PreAgree.xml -->
+  <string name="a8iznqcwat7a39-n3_at7a" mz="TxtUserItem">To fully protect your rights and interests, please read, understand and agree to the &lt;a href="disclaimer"&gt;Disclaimer&lt;/a&gt; and the &lt;a href="privacyPolicy" &gt;Privacy Policy&lt;/a&gt; before using SpacetimeReader.</string>
+  <string name="a8iznqcwat7a39-n5_at7a" mz="n5">Welcome</string>
+  <string name="a8iznqcwat7a39-n6_at7a" mz="BtnAgree">Agree</string>
+  <string name="a8iznqcwat7a39-n9_at7a" mz="BtnDisAgree">Disagree</string>
+  <!-- MainUI/slider/Slider86.xml -->
+  <string name="a8iznqcwl2fh44-n6_l2fh" mz="title">Sample</string>
+  <!-- MainUI/FastConfig/QuickNaviMenu.xml -->
+  <string name="a8iznqcwdwkt47-n23_n541" mz="CommonConfig">General</string>
+  <string name="a8iznqcwdwkt47-n24_n541" mz="TextConfig">Text</string>
+  <!-- MainUI/FastConfig/TextConfig.xml -->
+  <string name="a8iznqcwpsog4a-n97_ufin" mz="anchor0">Move</string>
+  <string name="a8iznqcwpsog4a-n69_psog" mz="n69">Size</string>
+  <string name="a8iznqcwpsog4a-n67_psog" mz="anchor1">Interval</string>
+  <string name="a8iznqcwpsog4a-n68_psog" mz="n68">Distance</string>
+  <string name="a8iznqcwpsog4a-n70_psog" mz="n70">Speed</string>
+  <!-- MainUI/FastConfig/CommonConfig.xml -->
+  <string name="a8iznqcwp9744s-n70_w93g" mz="TxtUsedTime">Read for {UsedTime=00:00:00} </string>
+  <string name="a8iznqcwp9744s-n79_cbnx" mz="n79">Read</string>
+  <string name="a8iznqcwp9744s-n80_cbnx" mz="BtnJump">Text</string>
+  <string name="a8iznqcwp9744s-n82_cbnx" mz="BtnCatalog">Contents</string>
+  <string name="a8iznqcwp9744s-n83_mghi" mz="BtnReset">Reset</string>
+  <string name="a8iznqcwp9744s-n84_mghi-0" mz="CbxReadMode"> Plane</string>
+  <string name="a8iznqcwp9744s-n84_mghi-1" mz="CbxReadMode"> 3D</string>
+  <string name="a8iznqcwp9744s-n86_11nt9" mz="ChbxShowTitle">Title</string>
+  <string name="a8iznqcwp9744s-n87_11nt9" mz="n87">Lines</string>
+  <string name="a8iznqcwp9744s-n88_11nt9" mz="n88">Width</string>
+  <string name="a8iznqcwp9744s-n91_11nt9" mz="ChbxAutoHideText">Hide Chars</string>
+  <string name="a8iznqcwp9744s-n92_11nt9-tips" mz="ChbxTPAllShow">Show all text after page turn or reset</string>
+  <string name="a8iznqcwp9744s-n92_11nt9" mz="ChbxTPAllShow">Flip Show</string>
+  <string name="a8iznqcwp9744s-n93_11nt9" mz="BtnResetPage">Reset Pos</string>
+  <string name="a8iznqcwp9744s-n94_11nt9" mz="BtnResetConfig">Default</string>
+  <!-- MainUI/Catalog.xml -->
+  <string name="a8iznqcwek274u-n11_iqru" mz="title">Contents</string>
+  <string name="a8iznqcwek274u-n33_ek27-0" mz="ListCatalog">Chapter 1 Sample Title</string>
+  <string name="a8iznqcwek274u-n33_ek27-1" mz="ListCatalog">Chapter 2</string>
+  <string name="a8iznqcwek274u-n33_ek27-2" mz="ListCatalog">Chapter 3</string>
+  <!-- MainUI/GuideLayer.xml -->
+  <string name="a8iznqcwqy6o1-n4_qy6o" mz="BtnSkip">Skip</string>
+  <string name="a8iznqcwqy6o1-n3_qy6o" mz="Text">Swipe up/down on the left side of the screen to flip the main book</string>
+  <!-- MainUI/Book/Book.xml -->
+  <string name="a8iznqcwsw3u5a-n8_sw3u" mz="CoverTitle">The Sorrows of Young Werther</string>
+  <string name="a8iznqcwsw3u5a-n9_sw3u" mz="title">The Sorrows of Young Werther</string>
+  <!-- MainUI/Book/ReadState.xml -->
+  <string name="a8iznqcwsjnp5g-n1_sjnp" mz="State">Reading</string>
+</resources>

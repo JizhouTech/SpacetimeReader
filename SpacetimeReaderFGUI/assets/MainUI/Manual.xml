@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1080,1920">
+  <displayList>
+    <graph id="n2_sjo6" name="n2" xy="0,0" size="1080,1920" type="rect" lineColor="#fff3f3f3" fillColor="#fff9f9f9">
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <text id="n11_iqru" name="Title" xy="1,115" size="1080,95" fontSize="50" align="center" leading="4" autoSize="none" text="指南">
+      <relation target="" sidePair="width-width,center-center,top-top"/>
+    </text>
+    <component id="n28_ve03" name="BtnReturn" src="ve032r" fileName="components/BtnReturn.xml" xy="0,115">
+      <relation target="" sidePair="left-left,top-top"/>
+    </component>
+    <component id="n34_evyg" name="TextViewManual" src="evyg37" fileName="components/TextViewManual.xml" xy="32,239" size="1028,1648">
+      <relation target="" sidePair="width-width,height-height,center-center,bottom-bottom"/>
+    </component>
+  </displayList>
+</component>

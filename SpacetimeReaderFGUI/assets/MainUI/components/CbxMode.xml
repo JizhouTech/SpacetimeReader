@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="100,100" extention="ComboBox">
+  <controller name="button" pages="0,up,1,down" selected="0"/>
+  <displayList>
+    <graph id="n0_ycp2" name="n0" xy="0,0" size="100,100" touchable="false" type="rect" lineSize="0" fillColor="#ffeeeeee" corner="15">
+      <gearDisplay controller="button" pages="0"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <graph id="n1_ycp2" name="n1" xy="0,0" size="100,100" touchable="false" type="rect" lineSize="0" fillColor="#ffeeeeee" corner="15">
+      <gearDisplay controller="button" pages="1"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <text id="n3_ycp2" name="title" xy="0,0" size="100,100" fontSize="40" align="center" vAlign="middle" autoSize="shrink" singleLine="true" text="">
+      <relation target="" sidePair="width-width,height-height"/>
+    </text>
+  </displayList>
+  <ComboBox dropdown="ui://a8iznqcwycp23b"/>
+</component>

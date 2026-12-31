@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1080,1920">
+  <displayList>
+    <loader id="n2_sjo6" name="bg0" xy="0,0" size="1080,1920" fill="scaleFree">
+      <relation target="" sidePair="width-width,height-height"/>
+    </loader>
+    <graph id="n4_at7a" name="bg1" xy="96,481" size="888,957" type="rect" lineSize="0" lineColor="#ffffffff" fillColor="#33ffffff">
+      <relation target="" sidePair="width-width,height-height%,center-center,middle-middle"/>
+    </graph>
+    <richtext id="n3_at7a" name="TxtUserItem" xy="157,708" size="775,350" fontSize="48" leading="8" ubb="true" autoSize="shrink" text="为了充分保障您的个人权益，在您使用时空书坊前，请您务必仔细阅读、充分理解并同意 &lt;a href=&quot;disclaimer&quot;&gt;免责声明&lt;/a&gt; 和 &lt;a href=&quot;privacyPolicy&quot; &gt;隐私政策&lt;/a&gt;">
+      <relation target="n4_at7a" sidePair="width-width,center-center,top-top%"/>
+    </richtext>
+    <text id="n5_at7a" name="n5" xy="161,553" size="757,72" fontSize="55" bold="true" text="欢迎使用时空书坊" align="center" autoSize="none">
+      <relation target="n4_at7a" sidePair="center-center,top-top%"/>
+    </text>
+    <component id="n6_at7a" name="BtnAgree" src="u64333" fileName="components/BtnChangePassWord.xml" xy="290,1249">
+      <relation target="n4_at7a" sidePair="center-center,top-top%"/>
+      <Button title="同意"/>
+    </component>
+    <component id="n9_at7a" name="BtnDisAgree" src="oxxx1x" fileName="components/Btn_Ch40_Blank.xml" xy="298,1109" size="484,94">
+      <relation target="n4_at7a" sidePair="center-center,bottom-bottom%"/>
+      <Button title="不同意"/>
+    </component>
+  </displayList>
+</component>

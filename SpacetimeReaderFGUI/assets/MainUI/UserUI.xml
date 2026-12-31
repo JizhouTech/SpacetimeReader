@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1080,1920" opaque="false">
+  <controller name="TabController" homePageType="specific" homePage="0" pages="0,SpaceTime,1,SingleBook,2,BookRoom,3,About,7,AboutApp,9,Agreement,11,Manual,12,PreAgree,14,FastConfigUI" selected="3">
+    <action type="play_transition" fromPage="0" toPage="14" transition="FastConfigIn"/>
+    <action type="play_transition" fromPage="" toPage="1" transition="SingleBookIn"/>
+  </controller>
+  <displayList>
+    <component id="n16_qp8t" name="About" src="qp8t1f" fileName="About.xml" xy="0,0">
+      <gearDisplay controller="TabController" pages="3"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </component>
+    <component id="n15_qp8t" name="BookRoom" src="qp8t1e" fileName="BookRoom.xml" xy="0,0">
+      <gearDisplay controller="TabController" pages="2"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </component>
+    <component id="n10_tlja" name="NaviMenu" src="tlja3" fileName="components/BottomNavigationMenu.xml" xy="0,1770">
+      <gearDisplay controller="TabController" pages="0,1,2,3,14"/>
+      <relation target="" sidePair="width-width,topext-bottom,bottomext-bottom"/>
+    </component>
+    <component id="n12_sjo6" name="SingleBook" src="sjo6d" fileName="SingleBook.xml" xy="0,0">
+      <gearDisplay controller="TabController" pages="1"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </component>
+    <component id="n22_lxj9" name="AboutApp" src="lxj92t" fileName="AboutApp.xml" xy="0,0">
+      <gearDisplay controller="TabController" pages="7"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </component>
+    <component id="n24_r4pj" name="Agreement" src="r4pj31" fileName="AgreementDlg.xml" xy="0,0">
+      <gearDisplay controller="TabController" pages="9"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </component>
+    <component id="n26_evyg" name="Manual" src="evyg36" fileName="Manual.xml" xy="0,0">
+      <gearDisplay controller="TabController" pages="11"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </component>
+    <component id="n27_at7a" name="PreAgree" src="at7a39" fileName="PreAgree.xml" xy="0,0">
+      <gearDisplay controller="TabController" pages="12"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </component>
+    <text id="n29_e1wf" name="TxtDelCharNum" xy="426,80" size="220,60" alpha="0" fontSize="45" align="center" vAlign="middle" vars="true" strokeColor="#ffffff" strokeSize="2" singleLine="true" text="消除文字:{DelCharNum=0}">
+      <gearDisplay controller="TabController" pages="0"/>
+      <relation target="" sidePair="center-center,top-top"/>
+    </text>
+    <component id="n30_dwkt" name="FastConfigUI" src="dwkt49" fileName="FastConfig/FastConfigUI.xml" xy="0,0">
+      <gearDisplay controller="TabController" pages="14"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </component>
+    <component id="n31_pbi2" name="GuideLayer" src="qy6o1" fileName="GuideLayer.xml" xy="0,0" visible="false">
+      <gearDisplay controller="TabController" pages=""/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </component>
+  </displayList>
+  <transition name="FastConfigIn">
+    <item time="0" type="XY" target="n30_dwkt" tween="true" startValue="0,950" endValue="0,0" duration="12"/>
+  </transition>
+  <transition name="SingleBookIn">
+    <item time="0" type="XY" target="n12_sjo6" tween="true" startValue="0,1920,0,1" endValue="0,0" duration="6"/>
+  </transition>
+  <transition name="SingleBookOut">
+    <item time="0" type="XY" target="n12_sjo6" tween="true" startValue="0,0" endValue="0,1920,0,1" duration="12" label2="End"/>
+  </transition>
+  <transition name="FastConfigOut">
+    <item time="0" type="XY" target="n30_dwkt" tween="true" startValue="0,0" endValue="0,920,0,0.479" duration="12" label2="End"/>
+  </transition>
+</component>

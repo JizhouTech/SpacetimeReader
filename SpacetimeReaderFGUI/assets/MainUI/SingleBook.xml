@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1080,1920">
+  <controller name="Switch" homePageType="specific" homePage="0" pages="0,Content,1,Catalog" selected="0">
+    <action type="play_transition" fromPage="0" toPage="1" transition="CatalogIn"/>
+    <action type="play_transition" fromPage="1" toPage="0" transition="CatalogOut"/>
+  </controller>
+  <displayList>
+    <graph id="n2_sjo6" name="n2" xy="1,-1" size="1080,1920" type="rect" lineColor="#fff8f8f8" fillColor="#fff8f8f8">
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <text id="n11_iqru" name="Title" xy="110,115" size="860,69" fontSize="50" align="center" leading="4" autoSize="shrink" text="破阵子·为陈同甫赋壮词以寄之">
+      <relation target="" sidePair="width-width,height-height,center-center,top-top"/>
+    </text>
+    <component id="n24_isvk" name="TextView" src="l5kx2" fileName="components/TextView.xml" xy="49,379" size="1005,1378">
+      <relation target="" sidePair="width-width,height-height,left-left,top-top"/>
+    </component>
+    <component id="n26_udgc" name="Slider" src="l2fh44" fileName="slider/Slider86.xml" xy="200,1787" size="680,86">
+      <relation target="" sidePair="width-width,center-center,bottom-bottom"/>
+      <Slider value="50" max="100"/>
+    </component>
+    <component id="n27_g7hz" name="BtnPreChapter" src="oxxx1x" fileName="components/Btn_Ch40_Blank.xml" xy="0,1780" size="211,100">
+      <relation target="" sidePair="left-left,top-bottom"/>
+      <Button title="上一章"/>
+    </component>
+    <component id="n28_g7hz" name="BtnNextChapter" src="oxxx1x" fileName="components/Btn_Ch40_Blank.xml" xy="868,1780" size="211,100">
+      <relation target="" sidePair="right-right,bottom-bottom"/>
+      <Button title="下一章"/>
+    </component>
+    <component id="n30_g7hz" name="BtnReturn" src="ve032r" fileName="components/BtnReturn.xml" xy="0,115">
+      <Button icon="ui://a8iznqcwycp23d" selectedIcon="ui://a8iznqcwycp23d"/>
+    </component>
+    <component id="n31_g7hz" name="BtnJump" src="ne5624" fileName="components/Btn_Ch40_Rect.xml" xy="46,247" size="380,86">
+      <relation target="" sidePair="width-width%,left-left%,top-top"/>
+      <Button title="从左上角开始阅读"/>
+    </component>
+    <component id="n32_g7hz" name="BtnRctPos" src="ne5624" fileName="components/Btn_Ch40_Rect.xml" xy="456,243" size="380,86">
+      <relation target="" sidePair="width-width%,left-left%,top-top"/>
+      <Button title="回到最近书签"/>
+    </component>
+    <component id="n34_ek27" name="BtnCatalog" src="ne5624" fileName="components/Btn_Ch40_Rect.xml" xy="874,243" size="153,86">
+      <relation target="" sidePair="width-width%,left-left%,top-top"/>
+      <Button title="目录"/>
+    </component>
+    <component id="n33_ek27" name="Catalog" src="ek274u" fileName="Catalog.xml" xy="-1500,0" size="1080,1920">
+      <gearDisplay controller="Switch" pages="0,1"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </component>
+  </displayList>
+  <transition name="CatalogIn">
+    <item time="0" type="XY" target="n33_ek27" tween="true" startValue="-1080,0,-1,0" endValue="0,0,0,0" duration="12"/>
+  </transition>
+  <transition name="CatalogOut">
+    <item time="0" type="XY" target="n33_ek27" tween="true" startValue="0,0,0,0" endValue="-1080,0,-1,0" duration="12"/>
+  </transition>
+</component>

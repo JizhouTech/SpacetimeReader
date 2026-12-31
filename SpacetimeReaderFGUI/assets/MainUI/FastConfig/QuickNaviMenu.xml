@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1080,150" extention="Label">
+  <controller name="RadioGroup" pages="0,CommonConfig,1,TextConfig" selected="0"/>
+  <displayList>
+    <graph id="n26_n541" name="bg" xy="0,0" size="1080,150" type="rect" lineSize="0"/>
+    <image id="n14_tlja" name="anchor" src="tljac" fileName="images/anchor.png" xy="540,199" visible="false">
+      <relation target="" sidePair="left-center%"/>
+    </image>
+    <component id="n23_n541" name="CommonConfig" src="n5413r" fileName="components/BtnNavi.xml" xy="1,0" size="540,150">
+      <relation target="" sidePair="left-center%"/>
+      <relation target="n14_tlja" sidePair="rightext-right"/>
+      <Button checked="true" title="通用" icon="ui://a8iznqcwk3zg4x" selectedIcon="ui://a8iznqcwk3zg4w" controller="RadioGroup" page="0"/>
+    </component>
+    <component id="n24_n541" name="TextConfig" src="n5413r" fileName="components/BtnNavi.xml" xy="540,0" size="540,150">
+      <gearDisplay controller="RadioGroup" pages=""/>
+      <relation target="" sidePair="right-right"/>
+      <relation target="n23_n541" sidePair="width-width"/>
+      <Button title="文字" icon="ui://a8iznqcwg7hz4f" selectedIcon="ui://a8iznqcwg7hz4g" controller="RadioGroup" page="1"/>
+    </component>
+  </displayList>
+</component>

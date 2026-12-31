@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1080,1770">
+  <displayList>
+    <graph id="n2_sjo6" name="n2" xy="0,0" size="1080,1770" type="rect" lineColor="#ffeeefef" fillColor="#ffeeefef">
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <text id="n11_iqru" name="Title" xy="-1,116" size="1080,66" fontSize="50" align="center" leading="4" autoSize="none" text="书坊">
+      <relation target="" sidePair="width-width,height-height,center-center,top-top"/>
+    </text>
+    <component id="n30_wk2g" name="n30" src="wk2g1t" fileName="components/BookType.xml" xy="50,164" size="470,108">
+      <relation target="" sidePair="left-left,top-top"/>
+      <Label title="示例书籍"/>
+    </component>
+    <component id="n32_wk2g" name="n32" src="wk2g1t" fileName="components/BookType.xml" xy="50,743" size="470,100">
+      <relation target="" sidePair="left-left"/>
+      <relation target="n34_wk2g" sidePair="bottom-top"/>
+      <Label title="本地书籍"/>
+    </component>
+    <list id="n33_wk2g" name="InnerBooks" xy="60,261" size="960,471" layout="row" overflow="scroll" scroll="horizontal" scrollBarFlags="144" scrollBar="hidden" scrollBarRes="ui://a8iznqcw9zfne,ui://a8iznqcw9zfn0" lineGap="20" colGap="60" defaultItem="ui://a8iznqcwsw3u5a" autoItemSize="false" autoClearItems="true">
+      <relation target="" sidePair="width-width,center-center,top-top"/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <list id="n34_wk2g" name="LocalBooks" xy="60,857" size="960,911" layout="flow_hz" overflow="scroll" scrollBarFlags="144" scrollBar="hidden" scrollBarRes="ui://a8iznqcw9zfne,ui://a8iznqcw9zfn0" lineGap="20" colGap="60" lineItemCount="3" defaultItem="ui://a8iznqcwsw3u5a" autoClearItems="true">
+      <relation target="" sidePair="width-width,center-center,top-top,bottomext-bottom"/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <component id="n42_oxxx" name="BtnImport" src="oxxx1x" fileName="components/Btn_Ch40_Blank.xml" xy="414,745" size="284,100">
+      <relation target="" sidePair="left-center"/>
+      <relation target="n34_wk2g" sidePair="bottom-top"/>
+      <Button title="导入epub/txt"/>
+    </component>
+    <component id="n43_oxxx" name="BtnSwitch" src="oxxx1y" fileName="components/Btn_Ch40_Switch.xml" xy="780,757" size="240,73">
+      <relation target="" sidePair="right-right"/>
+      <relation target="n34_wk2g" sidePair="bottom-top"/>
+    </component>
+  </displayList>
+</component>

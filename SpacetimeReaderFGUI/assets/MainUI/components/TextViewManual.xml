@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1005,1419" overflow="scroll" scrollBarFlags="148" scrollBar="hidden" scrollBarRes="ui://a8iznqcw9zfne,ui://a8iznqcw9zfn0">
+  <displayList>
+    <richtext id="n1_isvk" name="Chapter" xy="0,0" size="985,2853" fontSize="45" leading="20" ubb="true" autoSize="height" text="[color=#000000][size=50][b]·立体阅读方法：屏幕放到舒适的距离，选择背后的灯或者窗户作为参照物，将屏幕当做镜子观察参照物，此时视线焦点落到屏幕后，保持这种状态观察屏幕上的文字，就可以看到文字在立体的空间里移动。熟练后不需参照物就能把视线焦点调整到屏幕后方。[/size][/color] &lt;img src=&apos;ui://a8iznqcwdso65h&apos;/&gt;&#xA;[color=#000000][size=50][b][color=#000000][size=50][b]1 阅读页面[/b][/size][/color] &#xA;[b]1.1 时间暂停：[/b]书页外单指按下可暂停文字移动。&#xA;[b]1.2 文字定向：[/b]书页内长按，固定摇曳模式的文字移动方向。&#xA;[b]1.3 快捷菜单：[/b]左右屏幕侧边向上滑动或点击书页调出。&#xA;&#xA;[color=#000000][size=50][b]2 快捷菜单[/b][/size][/color] &#xA;[b]2.1 通用-朗读：[/b]需设备自带语音引擎，一般在“设置-辅助功能-无障碍-文字转语音”中设置。 &#xA;[b]2.2 通用-插图：[/b]在“阅读”页面中插入图片，可拖拽调整位置，双指缩放调整大小。快速点击图片三次可固定插图，插图固定后无法再调整。 &#xA;[b]2.3 文字-移动-自定义：[/b]可设置文字的移动速度、距离和时间间隔。&#xA;[b]2.4 页面：[/b]方向：文字从近到远或从远到近。自动翻页：所有文字移动到位后翻到下一页。文字自隐：文字移动到位后隐藏。&#xA;[b]2.5 其他-泡泡效果：[/b]书页外点击生成一个泡泡。">
+      <relation target="" sidePair="width-width,left-left"/>
+    </richtext>
+  </displayList>
+</component>

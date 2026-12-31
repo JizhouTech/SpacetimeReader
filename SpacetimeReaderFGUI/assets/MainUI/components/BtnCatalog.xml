@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="800,150" extention="Button">
+  <controller name="button" pages="0,up,1,down" selected="0"/>
+  <displayList>
+    <graph id="n4_cbnx" name="bg" xy="0,0" size="800,150" type="rect" lineSize="5" lineColor="#ff999999" fillColor="#00ffffff" corner="20">
+      <gearDisplay controller="button" pages="1"/>
+      <relation target="" sidePair="height-height,left-left,rightext-right"/>
+    </graph>
+    <text id="n3_oxxx" name="title" xy="57,0" size="685,150" fontSize="50" vAlign="middle" autoSize="ellipsis" singleLine="true" text="">
+      <relation target="" sidePair="height-height,left-left,rightext-right"/>
+    </text>
+  </displayList>
+  <Button mode="Radio"/>
+</component>

@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- MainUI/UserUI.xml -->
+  <string name="a8iznqcwtlja0-n29_e1wf" mz="TxtDelCharNum">消除文字:{DelCharNum=0}</string>
+  <!-- MainUI/components/BottomNavigationMenu.xml -->
+  <string name="a8iznqcwtlja3-n20_n541" mz="About">关于</string>
+  <string name="a8iznqcwtlja3-n23_n541" mz="SpaceTime">阅读</string>
+  <string name="a8iznqcwtlja3-n25_n541" mz="BookRoom">书坊</string>
+  <!-- MainUI/SingleBook.xml -->
+  <string name="a8iznqcwsjo6d-n11_iqru" mz="Title">破阵子·为陈同甫赋壮词以寄之</string>
+  <string name="a8iznqcwsjo6d-n27_g7hz" mz="BtnPreChapter">上一章</string>
+  <string name="a8iznqcwsjo6d-n28_g7hz" mz="BtnNextChapter">下一章</string>
+  <string name="a8iznqcwsjo6d-n31_g7hz" mz="BtnJump">从左上角开始阅读</string>
+  <string name="a8iznqcwsjo6d-n32_g7hz" mz="BtnRctPos">回到最近书签</string>
+  <string name="a8iznqcwsjo6d-n34_ek27" mz="BtnCatalog">目录</string>
+  <!-- MainUI/components/TextView.xml -->
+  <string name="a8iznqcwl5kx2-n1_isvk" mz="Chapter">    醉里挑灯看剑，梦回吹角连营。八百里分麾下炙，五十弦翻塞外声。沙场秋点兵。
+
+    马作的卢飞快，弓如霹雳弦惊。了却君王天下事，赢得生前身后名。可怜白发生！
+</string>
+  <!-- MainUI/BookRoom.xml -->
+  <string name="a8iznqcwqp8t1e-n11_iqru" mz="Title">书坊</string>
+  <string name="a8iznqcwqp8t1e-n30_wk2g" mz="n30">示例书籍</string>
+  <string name="a8iznqcwqp8t1e-n32_wk2g" mz="n32">本地书籍</string>
+  <string name="a8iznqcwqp8t1e-n42_oxxx" mz="BtnImport">导入epub/txt</string>
+  <!-- MainUI/About.xml -->
+  <string name="a8iznqcwqp8t1f-n11_iqru" mz="Title">关于</string>
+  <string name="a8iznqcwqp8t1f-n26_qp8t-0" mz="List">使用指南</string>
+  <string name="a8iznqcwqp8t1f-n26_qp8t-1" mz="List">免责声明</string>
+  <string name="a8iznqcwqp8t1f-n26_qp8t-2" mz="List">隐私政策</string>
+  <string name="a8iznqcwqp8t1f-n26_qp8t-3" mz="List">关于时空书坊</string>
+  <!-- MainUI/components/BtnConfigBar.xml -->
+  <string name="a8iznqcwwk2g1k-n3_wk2g" mz="title">示例文本</string>
+  <!-- MainUI/components/Btn_Ch40_Switch.xml -->
+  <string name="a8iznqcwoxxx1y-n4_oxxx" mz="n4">删除</string>
+  <string name="a8iznqcwoxxx1y-n5_oxxx" mz="n5">阅读</string>
+  <string name="a8iznqcwoxxx1y-n6_oxxx" mz="n6">点击</string>
+  <!-- MainUI/components/InfoDlg.xml -->
+  <string name="a8iznqcwoxxx22-n1_oxxx" mz="BtnPositive">确定</string>
+  <string name="a8iznqcwoxxx22-n2_oxxx" mz="BtnNegative">取消</string>
+  <string name="a8iznqcwoxxx22-n4_oxxx" mz="Title">消息窗口</string>
+  <!-- MainUI/components/CheckBox_Ch40_Blank.xml -->
+  <string name="a8iznqcwne5627-n4_ne56" mz="title">文本</string>
+  <!-- MainUI/components/BtnConfigBarNoIcon.xml -->
+  <string name="a8iznqcwrdwm2m-n3_wk2g" mz="title">示例文本</string>
+  <!-- MainUI/AboutApp.xml -->
+  <string name="a8iznqcwlxj92t-n11_iqru" mz="Title">关于时空书坊</string>
+  <string name="a8iznqcwlxj92t-n30_ve03" mz="TxtVersion">版本1.0.0</string>
+  <string name="a8iznqcwlxj92t-n32_ve03" mz="TxtUserItem">Copyright© 2025-2026, jizhou.tech. All rights reserved.</string>
+  <!-- MainUI/AgreementDlg.xml -->
+  <string name="a8iznqcwr4pj31-n11_iqru" mz="Title">用户须知</string>
+  <!-- MainUI/components/BtnChangePassWord.xml -->
+  <string name="a8iznqcwu64333-n1_hk1u" mz="title">修改密码</string>
+  <!-- MainUI/Manual.xml -->
+  <string name="a8iznqcwevyg36-n11_iqru" mz="Title">指南</string>
+  <!-- MainUI/components/TextViewManual.xml -->
+  <string name="a8iznqcwevyg37-n1_isvk" mz="Chapter">[color=#000000][size=50][b]·立体阅读方法：[/b]屏幕放到舒适的距离，选择背后的灯或者窗户作为参照物，将屏幕当做镜子观察参照物，此时视线焦点落到屏幕后，保持这种状态观察屏幕上的文字，就可以看到文字在立体的空间里移动。熟练后不需参照物就能把视线焦点调整到屏幕后方。[/size][/color] &lt;img src='ui://a8iznqcwdso65h'/&gt;
+[color=#000000][size=50][color=#000000][size=50][b]1 阅读页面[/b][/size][/color] 
+[b]1.1 时间暂停：[/b]书页外单指按下可暂停文字移动。
+[b]1.2 文字定向：[/b]书页内长按，固定立体模式的文字移动方向。
+[b]1.3 快捷菜单：[/b]左右屏幕侧边向上滑动或点击书页调出。
+
+[color=#000000][size=50][b]2 快捷菜单[/b][/size][/color] 
+[b]2.1 通用-文字自隐：[/b]文字移动到位后隐藏。
+[b]2.2 通用-翻页全显：[/b]翻页后显示所有文字。
+[b]2.3 文字-移动-自定义：[/b]可设置文字的移动速度、距离和时间间隔。</string>
+  <!-- MainUI/PreAgree.xml -->
+  <string name="a8iznqcwat7a39-n3_at7a" mz="TxtUserItem">为了充分保障您的个人权益，在您使用时空书坊前，请您务必仔细阅读、充分理解并同意 &lt;a href="disclaimer"&gt;免责声明&lt;/a&gt; 和 &lt;a href="privacyPolicy" &gt;隐私政策&lt;/a&gt;</string>
+  <string name="a8iznqcwat7a39-n5_at7a" mz="n5">欢迎使用时空书坊</string>
+  <string name="a8iznqcwat7a39-n6_at7a" mz="BtnAgree">同意</string>
+  <string name="a8iznqcwat7a39-n9_at7a" mz="BtnDisAgree">不同意</string>
+  <!-- MainUI/slider/Slider86.xml -->
+  <string name="a8iznqcwl2fh44-n6_l2fh" mz="title">示例</string>
+  <!-- MainUI/FastConfig/QuickNaviMenu.xml -->
+  <string name="a8iznqcwdwkt47-n23_n541" mz="CommonConfig">通用</string>
+  <string name="a8iznqcwdwkt47-n24_n541" mz="TextConfig">文字</string>
+  <!-- MainUI/FastConfig/TextConfig.xml -->
+  <string name="a8iznqcwpsog4a-n97_ufin" mz="anchor0">移动</string>
+  <string name="a8iznqcwpsog4a-n69_psog" mz="n69">大小</string>
+  <string name="a8iznqcwpsog4a-n67_psog" mz="anchor1">移动间隔</string>
+  <string name="a8iznqcwpsog4a-n68_psog" mz="n68">移动距离</string>
+  <string name="a8iznqcwpsog4a-n70_psog" mz="n70">移动速度</string>
+  <!-- MainUI/FastConfig/CommonConfig.xml -->
+  <string name="a8iznqcwp9744s-n70_w93g" mz="TxtUsedTime"> 您已阅读{UsedTime=00:00:00} </string>
+  <string name="a8iznqcwp9744s-n79_cbnx" mz="n79">阅读</string>
+  <string name="a8iznqcwp9744s-n80_cbnx" mz="BtnJump">章节跳转</string>
+  <string name="a8iznqcwp9744s-n82_cbnx" mz="BtnCatalog">目录</string>
+  <string name="a8iznqcwp9744s-n83_mghi" mz="BtnReset">复位</string>
+  <string name="a8iznqcwp9744s-n84_mghi-0" mz="CbxReadMode"> 平面模式</string>
+  <string name="a8iznqcwp9744s-n84_mghi-1" mz="CbxReadMode"> 立体模式</string>
+  <string name="a8iznqcwp9744s-n86_11nt9" mz="ChbxShowTitle">显示书名</string>
+  <string name="a8iznqcwp9744s-n87_11nt9" mz="n87">行数</string>
+  <string name="a8iznqcwp9744s-n88_11nt9" mz="n88">宽度</string>
+  <string name="a8iznqcwp9744s-n91_11nt9" mz="ChbxAutoHideText">文字自隐</string>
+  <string name="a8iznqcwp9744s-n92_11nt9-tips" mz="ChbxTPAllShow">翻页、复位后显示所有文字</string>
+  <string name="a8iznqcwp9744s-n92_11nt9" mz="ChbxTPAllShow">翻页全显</string>
+  <string name="a8iznqcwp9744s-n93_11nt9" mz="BtnResetPage">页面复位</string>
+  <string name="a8iznqcwp9744s-n94_11nt9" mz="BtnResetConfig">默认设置</string>
+  <!-- MainUI/Catalog.xml -->
+  <string name="a8iznqcwek274u-n11_iqru" mz="title">目录</string>
+  <string name="a8iznqcwek274u-n33_ek27-0" mz="ListCatalog">第一章 天若有情天亦老 人间正道是沧桑 此情</string>
+  <string name="a8iznqcwek274u-n33_ek27-1" mz="ListCatalog">第二章</string>
+  <string name="a8iznqcwek274u-n33_ek27-2" mz="ListCatalog">第三章</string>
+  <!-- MainUI/GuideLayer.xml -->
+  <string name="a8iznqcwqy6o1-n4_qy6o" mz="BtnSkip">跳过引导</string>
+  <string name="a8iznqcwqy6o1-n3_qy6o" mz="Text">在屏幕左侧上下滑动对主书籍翻页</string>
+  <!-- MainUI/Book/Book.xml -->
+  <string name="a8iznqcwsw3u5a-n8_sw3u" mz="CoverTitle">少年维特之烦恼</string>
+  <string name="a8iznqcwsw3u5a-n9_sw3u" mz="title">少年维特之烦恼</string>
+  <!-- MainUI/Book/ReadState.xml -->
+  <string name="a8iznqcwsjnp5g-n1_sjnp" mz="State">阅读中</string>
+</resources>

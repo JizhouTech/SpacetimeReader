@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1080,150" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <displayList>
+    <graph id="n0_wk2g" name="n0" xy="0,0" size="1080,150" touchable="false" type="rect" lineSize="0">
+      <gearDisplay controller="button" pages="0,2"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <graph id="n2_wk2g" name="n2" xy="0,0" size="1080,150" touchable="false" type="rect" lineSize="0" fillColor="#ffcccccc">
+      <gearDisplay controller="button" pages="1,3"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <text id="n3_wk2g" name="title" xy="51,0" size="773,150" fontSize="45" vAlign="middle" autoSize="shrink" singleLine="true" autoClearText="true" text="示例文本">
+      <relation target="" sidePair="height-height,left-left,top-top"/>
+    </text>
+    <image id="n5_wk2g" name="n5" src="p8031h" fileName="images/RArrow.png" xy="1001,50">
+      <relation target="" sidePair="middle-middle,right-right"/>
+    </image>
+  </displayList>
+  <Button/>
+</component>

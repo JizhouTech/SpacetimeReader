@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1080,350">
+  <controller name="Toggle" pages="0,Normal,1,UserDefine" selected="0">
+    <remark page="0" value="普通设置"/>
+    <remark page="1" value="用户自定义设置"/>
+  </controller>
+  <displayList>
+    <graph id="n82_psog" name="bg0" xy="0,0" size="1080,350" type="rect" lineSize="0" corner="25">
+      <relation target="" sidePair="width-width,height-height,top-top"/>
+    </graph>
+    <graph id="n83_psog" name="bg1" xy="0,188" size="1080,162" type="rect" lineSize="0">
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <text id="n97_ufin" name="anchor0" xy="46,219" size="100,61" fontSize="40" autoSize="shrink" text="移动">
+      <gearXY controller="Toggle" pages="0,1" values="46,219,0.043,0.626|-1500,255,-1.389,0.729" tween="true" positionsInPercent="true"/>
+      <relation target="" sidePair="left-left,bottom-bottom"/>
+    </text>
+    <text id="n69_psog" name="n69" xy="48,80" size="97,61" fontSize="40" autoSize="shrink" text="大小">
+      <relation target="n97_ufin" sidePair="left-left,bottom-bottom"/>
+    </text>
+    <component id="n78_psog" name="SldNearSize" src="l2fh44" fileName="slider/Slider86.xml" xy="182,67" size="814,86">
+      <relation target="" sidePair="width-width"/>
+      <relation target="n97_ufin" sidePair="left-left,bottom-bottom"/>
+      <Slider value="50" max="100"/>
+    </component>
+    <list id="n94_ufin" name="ListAnimationConfig" xy="182,216" size="814,67" layout="row" overflow="scroll" scroll="horizontal" scrollBar="hidden" colGap="10" defaultItem="ui://a8iznqcwu1cj4o" vAlign="middle" autoClearItems="true">
+      <relation target="" sidePair="width-width"/>
+      <relation target="n97_ufin" sidePair="left-left,bottom-bottom"/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <text id="n67_psog" name="anchor1" xy="1500,255" size="180,59" fontSize="40" autoSize="shrink" text="移动间隔">
+      <gearXY controller="Toggle" pages="0,1" values="1500,255,1.389,0.729|33,255,0.031,0.729" tween="true" positionsInPercent="true"/>
+      <relation target="" sidePair="left-left%,bottom-bottom"/>
+    </text>
+    <text id="n68_psog" name="n68" xy="1500,156" size="180,59" fontSize="40" autoSize="shrink" text="移动距离">
+      <relation target="n67_psog" sidePair="left-left,bottom-bottom"/>
+    </text>
+    <text id="n70_psog" name="n70" xy="1500,57" size="180,59" fontSize="40" autoSize="shrink" text="移动速度">
+      <relation target="n67_psog" sidePair="left-left,bottom-bottom"/>
+    </text>
+    <list id="n89_auzj" name="ListCharSpeed" xy="1708,53" size="743,67" layout="row" overflow="scroll" scroll="horizontal" scrollBarFlags="160" scrollBar="hidden" colGap="10" defaultItem="ui://a8iznqcwu1cj4o" vAlign="middle" autoClearItems="true">
+      <relation target="" sidePair="width-width"/>
+      <relation target="n67_psog" sidePair="left-left,bottom-bottom"/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <list id="n90_auzj" name="ListStopDistance" xy="1708,152" size="743,67" layout="row" overflow="scroll" scroll="horizontal" scrollBar="hidden" colGap="10" defaultItem="ui://a8iznqcwu1cj4o" vAlign="middle" autoClearItems="true">
+      <relation target="n67_psog" sidePair="left-left,bottom-bottom"/>
+      <relation target="" sidePair="width-width"/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <list id="n93_ufin" name="ListMoveInterval" xy="1707,251" size="744,67" layout="row" overflow="scroll" scroll="horizontal" scrollBar="hidden" colGap="10" defaultItem="ui://a8iznqcwu1cj4o" vAlign="middle" autoClearItems="true">
+      <relation target="n67_psog" sidePair="left-left,bottom-bottom"/>
+      <relation target="" sidePair="width-width"/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <component id="n96_ufin" name="Toggle" src="ufin4p" fileName="FastConfig/BtnToggle.xml" xy="2451,135">
+      <relation target="n67_psog" sidePair="bottom-bottom"/>
+      <relation target="" sidePair=""/>
+      <relation target="n90_auzj" sidePair="left-right"/>
+      <Button checked="true" controller="Toggle" page="0"/>
+    </component>
+  </displayList>
+</component>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1080,1770">
+  <displayList>
+    <graph id="n2_sjo6" name="n2" xy="1,1" size="1080,1770" type="rect" lineColor="#ffeeefef" fillColor="#ffeeefef">
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <text id="n11_iqru" name="Title" xy="1,115" size="1080,66" fontSize="50" align="center" leading="4" autoSize="none" text="关于">
+      <relation target="" sidePair="width-width,height-height,center-center,top-top"/>
+    </text>
+    <list id="n26_qp8t" name="List" xy="50,210" size="980,1558" overflow="scroll" scrollBarFlags="64" scrollBar="hidden" lineGap="6" defaultItem="ui://a8iznqcwrdwm2m">
+      <relation target="" sidePair="width-width%,height-height,center-center,top-top"/>
+      <item title="使用指南" name="BtnManual"/>
+      <item title="免责声明" name="BtnDisclaimer"/>
+      <item title="隐私政策" name="BtnPrivacy"/>
+      <item title="关于时空书坊" name="BtnAbout"/>
+    </list>
+  </displayList>
+</component>

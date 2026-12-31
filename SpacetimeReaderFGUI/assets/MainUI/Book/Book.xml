@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="280,500" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <displayList>
+    <component id="n7_sw3u" name="Cover" src="wk2g1w" fileName="Book/BookCover.xml" xy="0,0" size="280,400">
+      <relation target="" sidePair="width-width,center-center,top-top,bottomext-bottom"/>
+    </component>
+    <text id="n8_sw3u" name="CoverTitle" xy="41,82" size="197,252" fontSize="40" color="#333333" align="center" autoSize="none" bold="true" autoClearText="true" text="少年维特之烦恼">
+      <relation target="n7_sw3u" sidePair="width-width,height-height,center-center,middle-middle"/>
+    </text>
+    <text id="n9_sw3u" name="title" xy="0,411" size="280,89" fontSize="32" autoSize="shrink" text="少年维特之烦恼">
+      <relation target="" sidePair="width-width,left-left,bottom-bottom"/>
+    </text>
+    <component id="n12_sjnp" name="State" src="sjnp5g" fileName="Book/ReadState.xml" xy="176,354"/>
+  </displayList>
+  <Button/>
+</component>

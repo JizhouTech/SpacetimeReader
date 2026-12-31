@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="540,100" extention="Label">
+  <displayList>
+    <graph id="n2_wk2g" name="n2" xy="0,0" size="540,100"/>
+    <text id="n0_wk2g" name="title" xy="20,0" size="500,100" fontSize="40" vAlign="middle" autoSize="none" singleLine="true" text="">
+      <relation target="" sidePair="width-width,height-height,center-center"/>
+    </text>
+  </displayList>
+</component>

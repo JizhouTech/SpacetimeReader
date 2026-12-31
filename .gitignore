@@ -1,0 +1,19 @@
+Temp/
+Library/
+UserSettings/
+apk/
+/Assets/Fantasy Skybox FREE
+*.csproj
+/.vs
+/Logs
+/obj/Debug
+/.utmp/
+/apkios
+/.vscode
+/Recordings
+/Assets/Obfuz/SymbolObfus/symbol-mapping-debug.xml
+/Assets/Obfuz/SymbolObfus/symbol-mapping-debug.xml.meta
+.gradle/
+build/
+hs_err_pid*.log
+*.sln

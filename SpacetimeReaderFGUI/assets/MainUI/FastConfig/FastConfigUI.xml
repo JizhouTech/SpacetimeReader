@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1080,1920" opaque="false">
+  <controller name="TabController" homePageType="specific" homePage="0" pages="0,CommonConfig,2,TextConfig" selected="0"/>
+  <displayList>
+    <component id="n36_p974" name="CommonConfig" src="p9744s" fileName="FastConfig/CommonConfig.xml" xy="0,1130">
+      <gearDisplay controller="TabController" pages="0,2,3,4,5"/>
+      <gearXY controller="TabController" pages="0" values="0,1130" default="0,1920" tween="true"/>
+      <relation target="" sidePair="width-width,left-left"/>
+      <relation target="n30_dwkt" sidePair="bottom-top"/>
+    </component>
+    <component id="n32_psog" name="TextConfig" src="psog4a" fileName="FastConfig/TextConfig.xml" xy="0,1920">
+      <gearDisplay controller="TabController" pages="0,2,3,4"/>
+      <gearXY controller="TabController" pages="0,2" values="0,1920|0,1420" tween="true" duration="0.5"/>
+      <relation target="" sidePair="width-width%,left-left"/>
+      <relation target="n30_dwkt" sidePair="bottom-top"/>
+    </component>
+    <component id="n30_dwkt" name="QuickNaviMenu" src="dwkt47" fileName="FastConfig/QuickNaviMenu.xml" xy="0,1770">
+      <relation target="" sidePair="width-width,center-center,bottom-bottom"/>
+    </component>
+  </displayList>
+</component>

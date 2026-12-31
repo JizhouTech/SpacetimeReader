@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1080,150" extention="Label">
+  <controller name="RadioGroup" pages="0,SpaceTime,2,BookRoom,3,About" selected="0"/>
+  <displayList>
+    <graph id="n26_n541" name="bg" xy="0,0" size="1080,150" type="rect" lineSize="0"/>
+    <image id="n14_tlja" name="n14" src="tljac" fileName="images/anchor.png" xy="360,199" visible="false">
+      <relation target="" sidePair="left-center%"/>
+    </image>
+    <component id="n20_n541" name="About" src="n5413r" fileName="components/BtnNavi.xml" xy="720,0" size="360,150">
+      <relation target="" sidePair="right-right"/>
+      <relation target="n23_n541" sidePair="width-width"/>
+      <Button title="关于" icon="ui://a8iznqcwn5413s" selectedIcon="ui://a8iznqcwn5413w" controller="RadioGroup" page="3"/>
+    </component>
+    <component id="n23_n541" name="SpaceTime" src="n5413r" fileName="components/BtnNavi.xml" xy="0,0" size="360,150">
+      <relation target="" sidePair="left-left"/>
+      <relation target="n14_tlja" sidePair="rightext-left"/>
+      <Button checked="true" title="阅读" icon="ui://a8iznqcwn5413x" selectedIcon="ui://a8iznqcwn5413y" controller="RadioGroup" page="0"/>
+    </component>
+    <component id="n25_n541" name="BookRoom" src="n5413r" fileName="components/BtnNavi.xml" xy="360,0" size="360,150">
+      <relation target="n23_n541" sidePair="width-width"/>
+      <relation target="n14_tlja" sidePair="left-left"/>
+      <Button title="书坊" icon="ui://a8iznqcwn54141" selectedIcon="ui://a8iznqcwn54142" controller="RadioGroup" page="2"/>
+    </component>
+  </displayList>
+</component>

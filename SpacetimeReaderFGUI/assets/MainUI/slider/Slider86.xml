@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="200,86" extention="Slider">
+  <displayList>
+    <image id="n4_l2fh" name="bar" src="iqru1a" fileName="images/full bar.png" xy="31,-58" size="137,34" visible="false">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <graph id="n8_g7hz" name="bg" xy="0,10" size="200,66" type="rect" lineSize="0" fillColor="#ffeeeeee" corner="33">
+      <relation target="" sidePair="width-width,height-height,center-center,middle-middle"/>
+    </graph>
+    <graph id="n7_psog" name="DisplayBar" xy="0,10" size="191,66" type="rect" lineSize="0" fillColor="#ffe7eefb" corner="33">
+      <relation target="" sidePair="left-left"/>
+      <relation target="n4_l2fh" sidePair="rightext-right"/>
+    </graph>
+    <component id="n2_l2fh" name="grip" src="l2fh43" fileName="slider/Slider86_grip.xml" xy="124,0" size="86,86" aspect="true">
+      <relation target="" sidePair="middle-middle"/>
+      <relation target="n4_l2fh" sidePair="right-right"/>
+    </component>
+    <text id="n6_l2fh" name="title" xy="58,16" size="84,54" fontSize="40" align="center" vAlign="middle" singleLine="true" autoClearText="true" text="示例">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+  </displayList>
+  <Slider changeOnClick="false"/>
+</component>

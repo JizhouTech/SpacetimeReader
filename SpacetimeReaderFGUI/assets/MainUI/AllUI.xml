@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1080,1920" opaque="false">
+  <controller name="TabController" homePageType="specific" homePage="0" pages="0,UserUI" selected="0"/>
+  <displayList>
+    <component id="n30_dc47" name="UserUI" src="tlja0" fileName="UserUI.xml" xy="0,0">
+      <gearDisplay controller="TabController" pages="0"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </component>
+  </displayList>
+</component>

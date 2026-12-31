@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1080,1920" mask="n1_qy6o" reversedMask="true">
+  <displayList>
+    <graph id="n0_qy6o" name="n0" xy="0,0" size="1080,1920" type="rect" lineSize="0" fillColor="#bf000000">
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <component id="n4_qy6o" name="BtnSkip" src="qy6o2" fileName="btn45.xml" xy="862,100" size="200,75">
+      <relation target="" sidePair="right-right,top-top"/>
+      <Button title="跳过引导"/>
+    </component>
+    <graph id="n1_qy6o" name="Mask" xy="0,216" size="1080,1444" touchable="false" type="rect" lineSize="5" lineColor="#ffffffff">
+      <relation target="" sidePair="width-width,center-center,top-top,bottomext-bottom"/>
+    </graph>
+    <text id="n3_qy6o" name="Text" xy="46,1682" size="1000,138" fontSize="50" color="#ffffff" align="center" autoSize="none" bold="true" autoClearText="true" text="在屏幕左侧上下滑动对主书籍翻页">
+      <relation target="" sidePair="center-center,bottom-bottom"/>
+    </text>
+  </displayList>
+</component>

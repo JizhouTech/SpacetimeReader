@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="a8iznqcw">
+  <resources>
+    <component id="tlja0" name="UserUI.xml" path="/" exported="true"/>
+    <component id="tlja3" name="BottomNavigationMenu.xml" path="/components/"/>
+    <image id="tljac" name="anchor.png" path="/images/" exported="true"/>
+    <component id="sjo6d" name="SingleBook.xml" path="/" exported="true"/>
+    <image id="iqru1a" name="full bar.png" path="/images/" exported="true" scale="9grid" scale9grid="15,6,109,12"/>
+    <component id="9zfn0" name="ScrollBar_HZ.xml" path="/scrollbars/" exported="true"/>
+    <component id="9zfn2" name="ScrollUpButton.xml" path="/scrollbars/"/>
+    <component id="9zfn6" name="ScrollDownButton.xml" path="/scrollbars/"/>
+    <component id="9zfna" name="GripButton_HZ.xml" path="/scrollbars/"/>
+    <component id="9zfne" name="ScrollBar_VT.xml" path="/scrollbars/" exported="true"/>
+    <component id="9zfnf" name="GripButton_VT.xml" path="/scrollbars/"/>
+    <image id="9zfn1" name="s10.png.jpg" path="/scrollbars/images/" duplicatePadding="true"/>
+    <image id="9zfn3" name="s6.png.jpg" path="/scrollbars/images/" duplicatePadding="true"/>
+    <image id="9zfn4" name="s4.png.jpg" path="/scrollbars/images/" duplicatePadding="true"/>
+    <image id="9zfn5" name="s5.png.jpg" path="/scrollbars/images/" duplicatePadding="true"/>
+    <image id="9zfn7" name="s9.png.jpg" path="/scrollbars/images/" duplicatePadding="true"/>
+    <image id="9zfn8" name="s7.png.jpg" path="/scrollbars/images/" duplicatePadding="true"/>
+    <image id="9zfn9" name="s8.png.jpg" path="/scrollbars/images/" duplicatePadding="true"/>
+    <image id="9zfnb" name="s1.png.jpg" path="/scrollbars/images/" duplicatePadding="true"/>
+    <image id="9zfnc" name="s2.png.jpg" path="/scrollbars/images/" duplicatePadding="true"/>
+    <image id="9zfnd" name="s3.png.jpg" path="/scrollbars/images/" duplicatePadding="true"/>
+    <component id="l5kx2" name="TextView.xml" path="/components/"/>
+    <component id="qp8t1e" name="BookRoom.xml" path="/" exported="true"/>
+    <component id="qp8t1f" name="About.xml" path="/" exported="true"/>
+    <image id="p8031h" name="RArrow.png" path="/images/" exported="true"/>
+    <image id="p8031i" name="config.png" path="/images/" exported="true" scale9grid="12,12,24,24"/>
+    <component id="wk2g1k" name="BtnConfigBar.xml" path="/components/" exported="true"/>
+    <image id="wk2g1r" name="manual.png" path="/images/" exported="true"/>
+    <component id="wk2g1t" name="BookType.xml" path="/components/"/>
+    <component id="wk2g1w" name="BookCover.xml" path="/Book/" exported="true"/>
+    <component id="oxxx1x" name="Btn_Ch40_Blank.xml" path="/components/"/>
+    <component id="oxxx1y" name="Btn_Ch40_Switch.xml" path="/components/"/>
+    <image id="oxxx20" name="MsgDlg.png" path="/images/" exported="true"/>
+    <component id="oxxx22" name="InfoDlg.xml" path="/components/" exported="true"/>
+    <component id="ne5624" name="Btn_Ch40_Rect.xml" path="/components/"/>
+    <component id="ne5627" name="CheckBox_Ch40_Blank.xml" path="/components/"/>
+    <component id="rdwm2m" name="BtnConfigBarNoIcon.xml" path="/components/" exported="true"/>
+    <image id="ve032q" name="LArrow.png" path="/images/" exported="true"/>
+    <component id="ve032r" name="BtnReturn.xml" path="/components/"/>
+    <component id="lxj92t" name="AboutApp.xml" path="/" exported="true"/>
+    <component id="r4pj31" name="AgreementDlg.xml" path="/" exported="true"/>
+    <component id="u64333" name="BtnChangePassWord.xml" path="/components/"/>
+    <component id="evyg36" name="Manual.xml" path="/" exported="true"/>
+    <component id="evyg37" name="TextViewManual.xml" path="/components/" exported="true"/>
+    <component id="at7a39" name="PreAgree.xml" path="/" exported="true"/>
+    <component id="ycp23a" name="CbxMode_item.xml" path="/components/"/>
+    <component id="ycp23b" name="CbxMode_popup.xml" path="/components/"/>
+    <component id="ycp23c" name="CbxMode.xml" path="/components/" exported="true"/>
+    <image id="ycp23d" name="DArrow.png" path="/images/" exported="true"/>
+    <image id="qh5b3i" name="logoV1.0.1.png" path="/images/" exported="true"/>
+    <component id="dc473j" name="AllUI.xml" path="/" exported="true"/>
+    <component id="n5413r" name="BtnNavi.xml" path="/components/"/>
+    <image id="n5413s" name="Me0.png" path="/images/" exported="true"/>
+    <image id="n5413w" name="Me1.png" path="/images/" exported="true"/>
+    <image id="n5413x" name="mythzone0.png" path="/images/" exported="true"/>
+    <image id="n5413y" name="mythzone1.png" path="/images/" exported="true"/>
+    <image id="n54141" name="store0.png" path="/images/" exported="true"/>
+    <image id="n54142" name="store1.png" path="/images/" exported="true"/>
+    <component id="l2fh43" name="Slider86_grip.xml" path="/slider/"/>
+    <component id="l2fh44" name="Slider86.xml" path="/slider/"/>
+    <component id="dwkt47" name="QuickNaviMenu.xml" path="/FastConfig/"/>
+    <component id="dwkt49" name="FastConfigUI.xml" path="/FastConfig/" exported="true"/>
+    <component id="psog4a" name="TextConfig.xml" path="/FastConfig/" exported="true"/>
+    <image id="g7hz4f" name="text0.png" path="/images/" exported="true"/>
+    <image id="g7hz4g" name="text1.png" path="/images/" exported="true"/>
+    <component id="u1cj4o" name="BtnList.xml" path="/FastConfig/"/>
+    <component id="ufin4p" name="BtnToggle.xml" path="/FastConfig/"/>
+    <component id="p9744s" name="CommonConfig.xml" path="/FastConfig/" exported="true"/>
+    <component id="ek274u" name="Catalog.xml" path="/" exported="true"/>
+    <component id="ek274v" name="BtnCatalog.xml" path="/components/"/>
+    <image id="k3zg4w" name="common1.png" path="/images/" exported="true"/>
+    <image id="k3zg4x" name="common0.png" path="/images/" exported="true"/>
+    <component id="qy6o1" name="GuideLayer.xml" path="/" exported="true"/>
+    <component id="qy6o2" name="btn45.xml" path="/components/"/>
+    <component id="sw3u5a" name="Book.xml" path="/Book/" exported="true"/>
+    <image id="mghi5f" name="Cover.jpg" path="/Book/"/>
+    <component id="sjnp5g" name="ReadState.xml" path="/Book/"/>
+    <image id="dso65h" name="ChineseDiagram.jpg" path="/images/" exported="true" scale="tile"/>
+    <image id="d1zh5j" name="EnglishDiagram.jpg" path="/images/" exported="true"/>
+  </resources>
+  <publish name=""/>
+</packageDescription>

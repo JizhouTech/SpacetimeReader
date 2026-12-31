@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="270,150" extention="Button" bgColor="#666666">
+  <controller name="button" pages="0,up,1,down" selected="0"/>
+  <displayList>
+    <graph id="n0_ofzp" name="bg" xy="0,0" size="270,150" touchable="false" type="rect" lineSize="0">
+      <gearDisplay controller="button" pages="0,1,2,3"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <text id="n3_n541" name="title" xy="131,95" size="10,48" fontSize="35" color="#bbbbbb" singleLine="true" text="">
+      <gearColor controller="button" pages="0,1" values="#bbbbbb,#000000|#000000,#000000"/>
+      <relation target="" sidePair="center-center"/>
+    </text>
+    <loader id="n4_n541" name="icon" xy="95,11" size="80,80" align="center" vAlign="middle" fill="scaleFree">
+      <relation target="" sidePair="center-center"/>
+    </loader>
+  </displayList>
+  <Button mode="Radio"/>
+</component>
